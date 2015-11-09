@@ -1,4 +1,4 @@
-Welcome to the AccountServer wiki!
+#Welcome to the AccountServer wiki!
 
 See [README.mh](https://github.com/nikkilocke/AccountServer/blob/master/README.md) for installation and usage instructions.
 
@@ -10,7 +10,7 @@ Doing this was just not worthwhile for a small business like mine, so I had a lo
 
 As I know a lot about accounting software, and figured there would be lots of people in the same position as me, I decided I should write my own.
 
-I have released the first version as Open Source software, which has the following features:
+The first version has the following features:
 
 * Imports data exported from Quick Books. Journals are exported using a Quick Books report. The only limitation is that all sub-accounts must have unique names, as Quick Books does not distinguish between sub-accounts and main accounts in its journal report.
 * Import QIF files from Quicken and Microsoft Money
